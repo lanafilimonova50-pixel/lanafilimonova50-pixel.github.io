@@ -1,0 +1,12 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.lana.adventcalendar",
+      "sha256_cert_fingerprints": [
+        "8B:A9:ED:EE:25:BF:7B:86:79:12:8C:F9:BA:08:8F:1B:2A:EE:6A:9E:0B:EB:B1:0F:21:E8:7D:B8:CB:62:34:41"
+      ]
+    }
+  }
+]
